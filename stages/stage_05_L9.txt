@@ -1,0 +1,11 @@
+TITLE: Stage 6 — Ocean
+IMAGE: stage_L9_S5.txt
+NARRATIVE:
+Cold spray crosses the broad lakeshore as deep water rolls against black
+stones. The air grows unnaturally still, and even your footsteps seem
+reluctant to follow.
+
+CHOICES:
+Go left along the path => 8
+Follow the main trail => 9
+Veer right toward the ridge => 0

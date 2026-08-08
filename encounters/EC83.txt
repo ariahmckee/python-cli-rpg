@@ -1,0 +1,15 @@
+TITLE: Encounter 83 — Mountains (arid)
+IMAGE: encounter_arid_guide.txt
+NARRATIVE:
+A grizzled guide offers to lead along the spine of the crags. A gust
+scatters dust across the scene, briefly revealing a second set of
+tracks.
+
+OPTION1:
+Hire the guide
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Go alone
+OPTION2_EFFECT:
+DMG:-3

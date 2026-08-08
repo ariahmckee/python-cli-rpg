@@ -1,0 +1,14 @@
+TITLE: Encounter 12 — Forest
+IMAGE: encounter_forest_merchant.txt
+NARRATIVE:
+A merchant appears on a root-bridge, offering enchanted maps. The
+stranger keeps one hand hidden and watches your expression carefully.
+
+OPTION1:
+Bargain
+OPTION1_EFFECT:
+ITEM:+map
+OPTION2:
+Refuse
+OPTION2_EFFECT:
+DMG:-3

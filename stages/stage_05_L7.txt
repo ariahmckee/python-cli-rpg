@@ -1,0 +1,11 @@
+TITLE: Stage 6 — Desert
+IMAGE: stage_L7_S5.txt
+NARRATIVE:
+Heat shimmers above the badlands while dust curls around your boots. The
+air grows unnaturally still, and even your footsteps seem reluctant to
+follow.
+
+CHOICES:
+Go left along the path => 6
+Follow the main trail => 7
+Veer right toward the ridge => 8

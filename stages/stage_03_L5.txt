@@ -1,0 +1,9 @@
+TITLE: Stage 4 — River
+NARRATIVE:
+Waterfall mist drifts across the river trail and beads on your armor.
+The road forks around a newly ruined shrine whose candles still smoke.
+
+CHOICES:
+Go left along the path => 4
+Follow the main trail => 5
+Veer right toward the ridge => 6

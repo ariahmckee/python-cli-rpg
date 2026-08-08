@@ -1,0 +1,10 @@
+TITLE: Stage 1 — Meadow
+NARRATIVE:
+Wind combs the meadow grass into long green waves as the road narrows
+ahead. Far beyond the horizon, the Evil Wizard's tower is only a bruise
+against the sky.
+
+CHOICES:
+Go left along the path => 9
+Follow the main trail => 0
+Veer right toward the ridge => 1

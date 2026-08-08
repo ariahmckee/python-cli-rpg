@@ -1,0 +1,13 @@
+TITLE: Encounter 51 — River
+NARRATIVE:
+A rope bridge groans; a knot seems loose. Something unseen circles once
+beyond the edge of your vision.
+
+OPTION1:
+Try to cross carefully
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Run across
+OPTION2_EFFECT:
+DMG:-5

@@ -1,0 +1,10 @@
+TITLE: Stage 9 — Stream
+IMAGE: stage_L2_S8.txt
+NARRATIVE:
+Clear water chatters over pale stones beside the winding path. The final
+wild country falls behind you, leaving only the tower road ahead.
+
+CHOICES:
+Go left along the path => 1
+Follow the main trail => 2
+Veer right toward the ridge => 3

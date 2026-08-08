@@ -1,0 +1,11 @@
+TITLE: Stage 10 — Mountains
+IMAGE: stage_L3_S9.txt
+NARRATIVE:
+Snow hisses across the high mountain pass beneath a hard gray sky. The
+tower fills the horizon now; its gate stands open as though your arrival
+was expected.
+
+CHOICES:
+Go left along the path => 2
+Follow the main trail => 3
+Veer right toward the ridge => 4

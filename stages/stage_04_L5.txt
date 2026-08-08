@@ -1,0 +1,9 @@
+TITLE: Stage 5 — River
+NARRATIVE:
+Waterfall mist drifts across the river trail and beads on your armor. A
+distant bell sounds once, although no village appears on any map.
+
+CHOICES:
+Go left along the path => 4
+Follow the main trail => 5
+Veer right toward the ridge => 6

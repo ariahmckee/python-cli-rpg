@@ -1,0 +1,10 @@
+TITLE: Stage 5 — Mountains
+IMAGE: stage_L3_S4.txt
+NARRATIVE:
+Snow hisses across the high mountain pass beneath a hard gray sky. A
+distant bell sounds once, although no village appears on any map.
+
+CHOICES:
+Go left along the path => 2
+Follow the main trail => 3
+Veer right toward the ridge => 4

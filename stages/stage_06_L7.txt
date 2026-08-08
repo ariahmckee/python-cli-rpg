@@ -1,0 +1,11 @@
+TITLE: Stage 7 — Desert
+IMAGE: stage_L7_S6.txt
+NARRATIVE:
+Heat shimmers above the badlands while dust curls around your boots.
+Black birds wheel toward the tower, carrying scraps of silver ribbon in
+their claws.
+
+CHOICES:
+Go left along the path => 6
+Follow the main trail => 7
+Veer right toward the ridge => 8

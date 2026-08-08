@@ -1,0 +1,10 @@
+TITLE: Stage 1 — Mountains
+NARRATIVE:
+Snow hisses across the high mountain pass beneath a hard gray sky. Far
+beyond the horizon, the Evil Wizard's tower is only a bruise against the
+sky.
+
+CHOICES:
+Go left along the path => 2
+Follow the main trail => 3
+Veer right toward the ridge => 4

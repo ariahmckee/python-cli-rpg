@@ -1,0 +1,10 @@
+TITLE: Stage 2 — Mountains (arid)
+NARRATIVE:
+Sun-baked crags rise like broken battlements along the exposed ridge. A
+weathered milestone bears the wizard's sigil, confirming that you have
+entered his domain.
+
+CHOICES:
+Go left along the path => 7
+Follow the main trail => 8
+Veer right toward the ridge => 9

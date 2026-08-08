@@ -1,0 +1,10 @@
+TITLE: Encounter 27 — The Lake Leviathan
+IMAGE: encounter_lake_leviathan.txt
+NARRATIVE:
+A vast scaled shape rolls beneath the lake, and a leviathan's eye breaks
+the surface beside your narrow path.
+
+OPTION1: Offer it provisions from your pack
+OPTION1_EFFECT: ITEM:+leviathan_scale
+OPTION2: Sprint past before it rises
+OPTION2_EFFECT: DMG:-7

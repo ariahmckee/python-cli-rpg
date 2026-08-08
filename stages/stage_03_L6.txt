@@ -1,0 +1,9 @@
+TITLE: Stage 4 — Dark Forest
+NARRATIVE:
+The dark forest closes behind you, swallowing every familiar landmark.
+The road forks around a newly ruined shrine whose candles still smoke.
+
+CHOICES:
+Go left along the path => 5
+Follow the main trail => 6
+Veer right toward the ridge => 7

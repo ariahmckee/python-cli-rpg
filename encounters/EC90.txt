@@ -1,0 +1,14 @@
+TITLE: Encounter 90 — Ocean
+IMAGE: encounter_ocean_skiff.txt
+NARRATIVE:
+A fisherfolk call from a small skiff offering sailor's stew. A low note
+hums through the ground while you weigh the offer.
+
+OPTION1:
+Accept stew
+OPTION1_EFFECT:
+HEAL:+6
+OPTION2:
+Politely refuse
+OPTION2_EFFECT:
+NOCHANGE

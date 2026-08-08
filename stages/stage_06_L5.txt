@@ -1,0 +1,11 @@
+TITLE: Stage 7 — River
+IMAGE: stage_L5_S6.txt
+NARRATIVE:
+Waterfall mist drifts across the river trail and beads on your armor.
+Black birds wheel toward the tower, carrying scraps of silver ribbon in
+their claws.
+
+CHOICES:
+Go left along the path => 4
+Follow the main trail => 5
+Veer right toward the ridge => 6

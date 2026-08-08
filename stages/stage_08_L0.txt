@@ -1,0 +1,11 @@
+TITLE: Stage 9 — Meadow
+IMAGE: stage_L0_S8.txt
+NARRATIVE:
+Wind combs the meadow grass into long green waves as the road narrows
+ahead. The final wild country falls behind you, leaving only the tower
+road ahead.
+
+CHOICES:
+Go left along the path => 9
+Follow the main trail => 0
+Veer right toward the ridge => 1

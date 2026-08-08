@@ -1,0 +1,11 @@
+TITLE: Stage 7 — Dark Forest
+IMAGE: stage_L6_S6.txt
+NARRATIVE:
+The dark forest closes behind you, swallowing every familiar landmark.
+Black birds wheel toward the tower, carrying scraps of silver ribbon in
+their claws.
+
+CHOICES:
+Go left along the path => 5
+Follow the main trail => 6
+Veer right toward the ridge => 7

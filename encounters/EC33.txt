@@ -1,0 +1,15 @@
+TITLE: Encounter 33 — Mountains
+IMAGE: encounter_mountain_yeti.txt
+NARRATIVE:
+A cold-clad yeti ambles into view and offers to share a cave. A gust
+scatters dust across the scene, briefly revealing a second set of
+tracks.
+
+OPTION1:
+Follow to the cave
+OPTION1_EFFECT:
+HEAL:+8
+OPTION2:
+Refuse and prepare to fight
+OPTION2_EFFECT:
+DMG:-6

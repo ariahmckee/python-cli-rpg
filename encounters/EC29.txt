@@ -1,0 +1,14 @@
+TITLE: Encounter 29 — Stream
+IMAGE: encounter_water_fisher.txt
+NARRATIVE:
+You see fish leaping; a kindly fisherman offers a line. Whatever you
+decide, you sense that the tower has taken notice.
+
+OPTION1:
+Fish with him
+OPTION1_EFFECT:
+HEAL:+5
+OPTION2:
+Decline
+OPTION2_EFFECT:
+NOCHANGE

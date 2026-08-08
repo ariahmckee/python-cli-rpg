@@ -1,0 +1,13 @@
+TITLE: Encounter 72 — Desert
+NARRATIVE:
+A sand wraith stirs the dunes. The stranger keeps one hand hidden and
+watches your expression carefully.
+
+OPTION1:
+Hide behind rocks
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Stand and fight
+OPTION2_EFFECT:
+DMG:-8

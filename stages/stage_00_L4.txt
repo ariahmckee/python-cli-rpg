@@ -1,0 +1,11 @@
+TITLE: Stage 1 — Mine
+IMAGE: stage_L4_S0.txt
+NARRATIVE:
+Mineral light glimmers along the cavern walls as echoes multiply in the
+dark. Far beyond the horizon, the Evil Wizard's tower is only a bruise
+against the sky.
+
+CHOICES:
+Go left along the path => 3
+Follow the main trail => 4
+Veer right toward the ridge => 5

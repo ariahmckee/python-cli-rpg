@@ -1,0 +1,15 @@
+TITLE: Encounter 13 — Forest
+IMAGE: encounter_forest_fae.txt
+NARRATIVE:
+A fae lantern floats and hums; it beckons you deeper into the trees. A
+gust scatters dust across the scene, briefly revealing a second set of
+tracks.
+
+OPTION1:
+Follow the light
+OPTION1_EFFECT:
+HEAL:+4
+OPTION2:
+Ignore it
+OPTION2_EFFECT:
+NOCHANGE

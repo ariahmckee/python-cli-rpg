@@ -1,0 +1,14 @@
+TITLE: Encounter 60 — Dark Forest
+IMAGE: encounter_dark_pact.txt
+NARRATIVE:
+A shadowy figure offers a pact: a boon for a small memory. A low note
+hums through the ground while you weigh the offer.
+
+OPTION1:
+Accept
+OPTION1_EFFECT:
+ITEM:+memory
+OPTION2:
+Refuse
+OPTION2_EFFECT:
+DMG:-4

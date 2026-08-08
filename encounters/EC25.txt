@@ -1,0 +1,14 @@
+TITLE: Encounter 25 — Stream
+IMAGE: encounter_water_sprite.txt
+NARRATIVE:
+A water sprite challenges you to a riddle contest. For one breath, the
+surrounding wilderness becomes completely silent.
+
+OPTION1:
+Answer the riddle
+OPTION1_EFFECT:
+HEAL:+3
+OPTION2:
+Walk away
+OPTION2_EFFECT:
+DMG:-2

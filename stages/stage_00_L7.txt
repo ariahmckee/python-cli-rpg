@@ -1,0 +1,10 @@
+TITLE: Stage 1 — Desert
+NARRATIVE:
+Heat shimmers above the badlands while dust curls around your boots. Far
+beyond the horizon, the Evil Wizard's tower is only a bruise against the
+sky.
+
+CHOICES:
+Go left along the path => 6
+Follow the main trail => 7
+Veer right toward the ridge => 8

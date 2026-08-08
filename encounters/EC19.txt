@@ -1,0 +1,14 @@
+TITLE: Encounter 19 — Forest
+IMAGE: encounter_forest_fae.txt
+NARRATIVE:
+A fae lantern floats and hums; it beckons you deeper into the trees.
+Whatever you decide, you sense that the tower has taken notice.
+
+OPTION1:
+Follow the light
+OPTION1_EFFECT:
+HEAL:+4
+OPTION2:
+Ignore it
+OPTION2_EFFECT:
+NOCHANGE

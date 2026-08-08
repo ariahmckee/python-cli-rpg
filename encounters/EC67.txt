@@ -1,0 +1,13 @@
+TITLE: Encounter 67 — Dark Forest
+NARRATIVE:
+A thorned bramble moves to block the path. The path behind you seems
+subtly different when you glance back.
+
+OPTION1:
+Cut through
+OPTION1_EFFECT:
+DMG:-3
+OPTION2:
+Find another way
+OPTION2_EFFECT:
+NOCHANGE

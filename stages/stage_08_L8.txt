@@ -1,0 +1,11 @@
+TITLE: Stage 9 — Mountains (arid)
+IMAGE: stage_L8_S8.txt
+NARRATIVE:
+Sun-baked crags rise like broken battlements along the exposed ridge.
+The final wild country falls behind you, leaving only the tower road
+ahead.
+
+CHOICES:
+Go left along the path => 7
+Follow the main trail => 8
+Veer right toward the ridge => 9

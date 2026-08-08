@@ -1,0 +1,10 @@
+TITLE: Stage 10 — Stream
+NARRATIVE:
+Clear water chatters over pale stones beside the winding path. The tower
+fills the horizon now; its gate stands open as though your arrival was
+expected.
+
+CHOICES:
+Go left along the path => 1
+Follow the main trail => 2
+Veer right toward the ridge => 3

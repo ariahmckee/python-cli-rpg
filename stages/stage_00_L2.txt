@@ -1,0 +1,10 @@
+TITLE: Stage 1 — Stream
+NARRATIVE:
+Clear water chatters over pale stones beside the winding path. Far
+beyond the horizon, the Evil Wizard's tower is only a bruise against the
+sky.
+
+CHOICES:
+Go left along the path => 1
+Follow the main trail => 2
+Veer right toward the ridge => 3

@@ -1,0 +1,10 @@
+TITLE: Stage 3 — Mountains (arid)
+NARRATIVE:
+Sun-baked crags rise like broken battlements along the exposed ridge.
+Fresh tracks cross your route and vanish toward cover before you can
+identify them.
+
+CHOICES:
+Go left along the path => 7
+Follow the main trail => 8
+Veer right toward the ridge => 9

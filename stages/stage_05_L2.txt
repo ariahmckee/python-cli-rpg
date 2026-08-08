@@ -1,0 +1,11 @@
+TITLE: Stage 6 — Stream
+IMAGE: stage_L2_S5.txt
+NARRATIVE:
+Clear water chatters over pale stones beside the winding path. The air
+grows unnaturally still, and even your footsteps seem reluctant to
+follow.
+
+CHOICES:
+Go left along the path => 1
+Follow the main trail => 2
+Veer right toward the ridge => 3

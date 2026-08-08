@@ -1,0 +1,11 @@
+TITLE: Stage 8 — Ocean
+IMAGE: stage_L9_S7.txt
+NARRATIVE:
+Cold spray crosses the broad lakeshore as deep water rolls against black
+stones. Magic prickles across your skin as crooked spires become visible
+through the haze.
+
+CHOICES:
+Go left along the path => 8
+Follow the main trail => 9
+Veer right toward the ridge => 0

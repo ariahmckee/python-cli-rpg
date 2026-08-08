@@ -1,0 +1,13 @@
+TITLE: Encounter 92 — Ocean
+NARRATIVE:
+A bottle with a message sways on the shore. The stranger keeps one hand
+hidden and watches your expression carefully.
+
+OPTION1:
+Open it
+OPTION1_EFFECT:
+ITEM:+map_piece
+OPTION2:
+Leave it
+OPTION2_EFFECT:
+NOCHANGE

@@ -1,0 +1,13 @@
+TITLE: Encounter 74 — Desert
+NARRATIVE:
+A mirage hides a shattered shrine with a relic. The wizard's mark
+flashes on a nearby stone and then fades.
+
+OPTION1:
+Investigate
+OPTION1_EFFECT:
+ITEM:+relic
+OPTION2:
+Ignore the shimmering
+OPTION2_EFFECT:
+NOCHANGE

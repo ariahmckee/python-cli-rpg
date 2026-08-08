@@ -1,0 +1,10 @@
+TITLE: Stage 6 — River
+NARRATIVE:
+Waterfall mist drifts across the river trail and beads on your armor.
+The air grows unnaturally still, and even your footsteps seem reluctant
+to follow.
+
+CHOICES:
+Go left along the path => 4
+Follow the main trail => 5
+Veer right toward the ridge => 6

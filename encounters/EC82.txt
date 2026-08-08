@@ -1,0 +1,13 @@
+TITLE: Encounter 82 — Mountains (arid)
+NARRATIVE:
+A hawk circles and drops a strip of leather with a note. The stranger
+keeps one hand hidden and watches your expression carefully.
+
+OPTION1:
+Read the note
+OPTION1_EFFECT:
+ITEM:+note
+OPTION2:
+Toss it away
+OPTION2_EFFECT:
+NOCHANGE

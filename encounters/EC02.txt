@@ -1,0 +1,14 @@
+TITLE: Encounter 02 — Meadow
+IMAGE: encounter_meadow_merchant.txt
+NARRATIVE:
+A merchant wagon creaks by, a tired seller with a friendly grin. The
+stranger keeps one hand hidden and watches your expression carefully.
+
+OPTION1:
+Barter for rations
+OPTION1_EFFECT:
+ITEM:+rations
+OPTION2:
+Refuse and move on
+OPTION2_EFFECT:
+DMG:-2

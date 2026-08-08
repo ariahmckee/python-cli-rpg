@@ -1,0 +1,14 @@
+TITLE: Encounter 80 — Mountains (arid)
+IMAGE: encounter_arid_guide.txt
+NARRATIVE:
+A grizzled guide offers to lead along the spine of the crags. A low note
+hums through the ground while you weigh the offer.
+
+OPTION1:
+Hire the guide
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Go alone
+OPTION2_EFFECT:
+DMG:-3

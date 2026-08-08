@@ -1,0 +1,10 @@
+TITLE: Stage 8 — Meadow
+NARRATIVE:
+Wind combs the meadow grass into long green waves as the road narrows
+ahead. Magic prickles across your skin as crooked spires become visible
+through the haze.
+
+CHOICES:
+Go left along the path => 9
+Follow the main trail => 0
+Veer right toward the ridge => 1

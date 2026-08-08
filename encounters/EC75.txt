@@ -1,0 +1,13 @@
+TITLE: Encounter 75 — Desert
+NARRATIVE:
+A sand wraith stirs the dunes. For one breath, the surrounding
+wilderness becomes completely silent.
+
+OPTION1:
+Hide behind rocks
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Stand and fight
+OPTION2_EFFECT:
+DMG:-8

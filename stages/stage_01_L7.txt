@@ -1,0 +1,10 @@
+TITLE: Stage 2 — Desert
+NARRATIVE:
+Heat shimmers above the badlands while dust curls around your boots. A
+weathered milestone bears the wizard's sigil, confirming that you have
+entered his domain.
+
+CHOICES:
+Go left along the path => 6
+Follow the main trail => 7
+Veer right toward the ridge => 8

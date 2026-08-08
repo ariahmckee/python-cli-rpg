@@ -1,0 +1,14 @@
+TITLE: Encounter 70 — Desert
+IMAGE: encounter_desert_caravan.txt
+NARRATIVE:
+A lone caravan offers cool water—for a price. A low note hums through
+the ground while you weigh the offer.
+
+OPTION1:
+Pay for water
+OPTION1_EFFECT:
+ITEM:+water
+OPTION2:
+Keep moving
+OPTION2_EFFECT:
+DMG:-5

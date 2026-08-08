@@ -1,0 +1,10 @@
+TITLE: Stage 10 — River
+NARRATIVE:
+Waterfall mist drifts across the river trail and beads on your armor.
+The tower fills the horizon now; its gate stands open as though your
+arrival was expected.
+
+CHOICES:
+Go left along the path => 4
+Follow the main trail => 5
+Veer right toward the ridge => 6

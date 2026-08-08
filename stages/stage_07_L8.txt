@@ -1,0 +1,11 @@
+TITLE: Stage 8 — Mountains (arid)
+IMAGE: stage_L8_S7.txt
+NARRATIVE:
+Sun-baked crags rise like broken battlements along the exposed ridge.
+Magic prickles across your skin as crooked spires become visible through
+the haze.
+
+CHOICES:
+Go left along the path => 7
+Follow the main trail => 8
+Veer right toward the ridge => 9

@@ -1,0 +1,14 @@
+TITLE: Encounter 00 — Meadow
+IMAGE: encounter_meadow_hare.txt
+NARRATIVE:
+A talking hare offers a hidden pouch beneath a tuft of grass. A low note
+hums through the ground while you weigh the offer.
+
+OPTION1:
+Search the tuft
+OPTION1_EFFECT:
+ITEM:+potion
+OPTION2:
+Politely decline
+OPTION2_EFFECT:
+NOCHANGE

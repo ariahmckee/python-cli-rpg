@@ -1,0 +1,13 @@
+TITLE: Encounter 07 — Meadow
+NARRATIVE:
+A satchel lies half-buried in the grass; its cloth is embroidered. The
+path behind you seems subtly different when you glance back.
+
+OPTION1:
+Open it
+OPTION1_EFFECT:
+HEAL:+6
+OPTION2:
+Leave it be
+OPTION2_EFFECT:
+DMG:-3

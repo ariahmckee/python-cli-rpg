@@ -1,0 +1,9 @@
+TITLE: Stage 4 — Desert
+NARRATIVE:
+Heat shimmers above the badlands while dust curls around your boots. The
+road forks around a newly ruined shrine whose candles still smoke.
+
+CHOICES:
+Go left along the path => 6
+Follow the main trail => 7
+Veer right toward the ridge => 8

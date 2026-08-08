@@ -1,0 +1,10 @@
+TITLE: Stage 2 — Mine
+NARRATIVE:
+Mineral light glimmers along the cavern walls as echoes multiply in the
+dark. A weathered milestone bears the wizard's sigil, confirming that
+you have entered his domain.
+
+CHOICES:
+Go left along the path => 3
+Follow the main trail => 4
+Veer right toward the ridge => 5

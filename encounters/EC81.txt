@@ -1,0 +1,13 @@
+TITLE: Encounter 81 — Mountains (arid)
+NARRATIVE:
+A collapsed ledge reveals a cache of dried fruit. Something unseen
+circles once beyond the edge of your vision.
+
+OPTION1:
+Take some
+OPTION1_EFFECT:
+HEAL:+5
+OPTION2:
+Leave it be
+OPTION2_EFFECT:
+NOCHANGE

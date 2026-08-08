@@ -1,0 +1,9 @@
+TITLE: Stage 1 — Forest
+NARRATIVE:
+Ancient branches knit a shifting roof above the forest trail. Far beyond
+the horizon, the Evil Wizard's tower is only a bruise against the sky.
+
+CHOICES:
+Go left along the path => 0
+Follow the main trail => 1
+Veer right toward the ridge => 2

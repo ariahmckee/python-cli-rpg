@@ -1,0 +1,13 @@
+TITLE: Encounter 24 — Stream
+NARRATIVE:
+A shell glows on the bank; inside is a note and a sweet smell. The
+wizard's mark flashes on a nearby stone and then fades.
+
+OPTION1:
+Open the shell
+OPTION1_EFFECT:
+ITEM:+shell
+OPTION2:
+Toss it back
+OPTION2_EFFECT:
+NOCHANGE

@@ -1,0 +1,9 @@
+TITLE: Stage 4 — Stream
+NARRATIVE:
+Clear water chatters over pale stones beside the winding path. The road
+forks around a newly ruined shrine whose candles still smoke.
+
+CHOICES:
+Go left along the path => 1
+Follow the main trail => 2
+Veer right toward the ridge => 3

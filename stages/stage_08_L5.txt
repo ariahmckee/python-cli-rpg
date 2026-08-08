@@ -1,0 +1,11 @@
+TITLE: Stage 9 — River
+IMAGE: stage_L5_S8.txt
+NARRATIVE:
+Waterfall mist drifts across the river trail and beads on your armor.
+The final wild country falls behind you, leaving only the tower road
+ahead.
+
+CHOICES:
+Go left along the path => 4
+Follow the main trail => 5
+Veer right toward the ridge => 6

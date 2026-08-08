@@ -1,0 +1,13 @@
+TITLE: Encounter 58 — River
+NARRATIVE:
+A water nymph hums a song that makes you sleepy. Cold blue sparks drift
+through the air and vanish before touching the earth.
+
+OPTION1:
+Listen
+OPTION1_EFFECT:
+HEAL:+3
+OPTION2:
+Cover your ears
+OPTION2_EFFECT:
+NOCHANGE

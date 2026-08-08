@@ -1,0 +1,13 @@
+TITLE: Encounter 68 — Dark Forest
+NARRATIVE:
+A witch's hut sits on gnarled roots; a cauldron bubbles. Cold blue
+sparks drift through the air and vanish before touching the earth.
+
+OPTION1:
+Ask for aid
+OPTION1_EFFECT:
+HEAL:+7
+OPTION2:
+Sneak past
+OPTION2_EFFECT:
+DMG:-2

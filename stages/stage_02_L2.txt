@@ -1,0 +1,10 @@
+TITLE: Stage 3 — Stream
+NARRATIVE:
+Clear water chatters over pale stones beside the winding path. Fresh
+tracks cross your route and vanish toward cover before you can identify
+them.
+
+CHOICES:
+Go left along the path => 1
+Follow the main trail => 2
+Veer right toward the ridge => 3

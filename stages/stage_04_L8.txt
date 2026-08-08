@@ -1,0 +1,9 @@
+TITLE: Stage 5 — Mountains (arid)
+NARRATIVE:
+Sun-baked crags rise like broken battlements along the exposed ridge. A
+distant bell sounds once, although no village appears on any map.
+
+CHOICES:
+Go left along the path => 7
+Follow the main trail => 8
+Veer right toward the ridge => 9

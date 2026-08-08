@@ -1,0 +1,14 @@
+TITLE: Encounter 49 — Mine
+IMAGE: encounter_mine_miner.txt
+NARRATIVE:
+A miner offers a rusty pick in exchange for a song. Whatever you decide,
+you sense that the tower has taken notice.
+
+OPTION1:
+Sing
+OPTION1_EFFECT:
+ITEM:+pick
+OPTION2:
+Decline
+OPTION2_EFFECT:
+DMG:-2

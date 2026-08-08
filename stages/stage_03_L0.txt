@@ -1,0 +1,11 @@
+TITLE: Stage 4 — Meadow
+IMAGE: stage_L0_S3.txt
+NARRATIVE:
+Wind combs the meadow grass into long green waves as the road narrows
+ahead. The road forks around a newly ruined shrine whose candles still
+smoke.
+
+CHOICES:
+Go left along the path => 9
+Follow the main trail => 0
+Veer right toward the ridge => 1

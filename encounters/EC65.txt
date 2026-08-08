@@ -1,0 +1,13 @@
+TITLE: Encounter 65 — Dark Forest
+NARRATIVE:
+A witch's hut sits on gnarled roots; a cauldron bubbles. For one breath,
+the surrounding wilderness becomes completely silent.
+
+OPTION1:
+Ask for aid
+OPTION1_EFFECT:
+HEAL:+7
+OPTION2:
+Sneak past
+OPTION2_EFFECT:
+DMG:-2

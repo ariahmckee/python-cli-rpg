@@ -1,0 +1,10 @@
+TITLE: Stage 5 — Mine
+NARRATIVE:
+Mineral light glimmers along the cavern walls as echoes multiply in the
+dark. A distant bell sounds once, although no village appears on any
+map.
+
+CHOICES:
+Go left along the path => 3
+Follow the main trail => 4
+Veer right toward the ridge => 5

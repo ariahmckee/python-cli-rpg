@@ -1,0 +1,10 @@
+TITLE: Stage 6 — Forest
+NARRATIVE:
+Ancient branches knit a shifting roof above the forest trail. The air
+grows unnaturally still, and even your footsteps seem reluctant to
+follow.
+
+CHOICES:
+Go left along the path => 0
+Follow the main trail => 1
+Veer right toward the ridge => 2

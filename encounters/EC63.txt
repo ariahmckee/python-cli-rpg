@@ -1,0 +1,15 @@
+TITLE: Encounter 63 — Dark Forest
+IMAGE: encounter_dark_pact.txt
+NARRATIVE:
+A shadowy figure offers a pact: a boon for a small memory. A gust
+scatters dust across the scene, briefly revealing a second set of
+tracks.
+
+OPTION1:
+Accept
+OPTION1_EFFECT:
+ITEM:+memory
+OPTION2:
+Refuse
+OPTION2_EFFECT:
+DMG:-4

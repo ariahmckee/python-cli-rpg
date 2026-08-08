@@ -1,0 +1,11 @@
+TITLE: Stage 1 — Dark Forest
+IMAGE: stage_L6_S0.txt
+NARRATIVE:
+The dark forest closes behind you, swallowing every familiar landmark.
+Far beyond the horizon, the Evil Wizard's tower is only a bruise against
+the sky.
+
+CHOICES:
+Go left along the path => 5
+Follow the main trail => 6
+Veer right toward the ridge => 7

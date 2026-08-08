@@ -1,0 +1,14 @@
+TITLE: Encounter 15 — Forest
+IMAGE: encounter_forest_merchant.txt
+NARRATIVE:
+A merchant appears on a root-bridge, offering enchanted maps. For one
+breath, the surrounding wilderness becomes completely silent.
+
+OPTION1:
+Bargain
+OPTION1_EFFECT:
+ITEM:+map
+OPTION2:
+Refuse
+OPTION2_EFFECT:
+DMG:-3

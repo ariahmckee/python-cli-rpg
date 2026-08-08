@@ -1,0 +1,13 @@
+TITLE: Encounter 32 — Mountains
+NARRATIVE:
+A trapped ibex bleats; freeing it might bring luck. The stranger keeps
+one hand hidden and watches your expression carefully.
+
+OPTION1:
+Free it
+OPTION1_EFFECT:
+ITEM:+meat
+OPTION2:
+Ignore it
+OPTION2_EFFECT:
+NOCHANGE

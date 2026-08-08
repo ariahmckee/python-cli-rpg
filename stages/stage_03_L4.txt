@@ -1,0 +1,11 @@
+TITLE: Stage 4 — Mine
+IMAGE: stage_L4_S3.txt
+NARRATIVE:
+Mineral light glimmers along the cavern walls as echoes multiply in the
+dark. The road forks around a newly ruined shrine whose candles still
+smoke.
+
+CHOICES:
+Go left along the path => 3
+Follow the main trail => 4
+Veer right toward the ridge => 5

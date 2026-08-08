@@ -1,0 +1,14 @@
+TITLE: Encounter 79 — Desert
+IMAGE: encounter_desert_caravan.txt
+NARRATIVE:
+A lone caravan offers cool water—for a price. Whatever you decide, you
+sense that the tower has taken notice.
+
+OPTION1:
+Pay for water
+OPTION1_EFFECT:
+ITEM:+water
+OPTION2:
+Keep moving
+OPTION2_EFFECT:
+DMG:-5

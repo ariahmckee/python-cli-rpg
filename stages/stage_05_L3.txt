@@ -1,0 +1,10 @@
+TITLE: Stage 6 — Mountains
+NARRATIVE:
+Snow hisses across the high mountain pass beneath a hard gray sky. The
+air grows unnaturally still, and even your footsteps seem reluctant to
+follow.
+
+CHOICES:
+Go left along the path => 2
+Follow the main trail => 3
+Veer right toward the ridge => 4

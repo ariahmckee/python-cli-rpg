@@ -1,0 +1,14 @@
+TITLE: Encounter 18 — Forest
+IMAGE: encounter_forest_merchant.txt
+NARRATIVE:
+A merchant appears on a root-bridge, offering enchanted maps. Cold blue
+sparks drift through the air and vanish before touching the earth.
+
+OPTION1:
+Bargain
+OPTION1_EFFECT:
+ITEM:+map
+OPTION2:
+Refuse
+OPTION2_EFFECT:
+DMG:-3

@@ -1,0 +1,13 @@
+TITLE: Encounter 17 — Forest
+NARRATIVE:
+A mossy stump hides a carved wooden box with a riddle. The path behind
+you seems subtly different when you glance back.
+
+OPTION1:
+Solve the riddle
+OPTION1_EFFECT:
+ITEM:+trinket
+OPTION2:
+Break it open
+OPTION2_EFFECT:
+DMG:-2

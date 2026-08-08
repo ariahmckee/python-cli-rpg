@@ -1,0 +1,10 @@
+TITLE: Stage 10 — Desert
+NARRATIVE:
+Heat shimmers above the badlands while dust curls around your boots. The
+tower fills the horizon now; its gate stands open as though your arrival
+was expected.
+
+CHOICES:
+Go left along the path => 6
+Follow the main trail => 7
+Veer right toward the ridge => 8

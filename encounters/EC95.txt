@@ -1,0 +1,13 @@
+TITLE: Encounter 95 — Ocean
+NARRATIVE:
+A bottle with a message sways on the shore. For one breath, the
+surrounding wilderness becomes completely silent.
+
+OPTION1:
+Open it
+OPTION1_EFFECT:
+ITEM:+map_piece
+OPTION2:
+Leave it
+OPTION2_EFFECT:
+NOCHANGE

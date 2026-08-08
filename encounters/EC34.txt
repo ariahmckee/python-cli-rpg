@@ -1,0 +1,13 @@
+TITLE: Encounter 34 — Mountains
+NARRATIVE:
+An avalanche thunder rolls nearby; a shepherd points to a safer pass.
+The wizard's mark flashes on a nearby stone and then fades.
+
+OPTION1:
+Take the safe pass
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Dash across the slope
+OPTION2_EFFECT:
+DMG:-7

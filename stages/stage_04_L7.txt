@@ -1,0 +1,10 @@
+TITLE: Stage 5 — Desert
+IMAGE: stage_L7_S4.txt
+NARRATIVE:
+Heat shimmers above the badlands while dust curls around your boots. A
+distant bell sounds once, although no village appears on any map.
+
+CHOICES:
+Go left along the path => 6
+Follow the main trail => 7
+Veer right toward the ridge => 8

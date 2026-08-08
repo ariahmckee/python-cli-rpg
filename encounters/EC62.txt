@@ -1,0 +1,13 @@
+TITLE: Encounter 62 — Dark Forest
+NARRATIVE:
+A witch's hut sits on gnarled roots; a cauldron bubbles. The stranger
+keeps one hand hidden and watches your expression carefully.
+
+OPTION1:
+Ask for aid
+OPTION1_EFFECT:
+HEAL:+7
+OPTION2:
+Sneak past
+OPTION2_EFFECT:
+DMG:-2

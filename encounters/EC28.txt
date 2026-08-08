@@ -1,0 +1,14 @@
+TITLE: Encounter 28 — Stream
+IMAGE: encounter_water_sprite.txt
+NARRATIVE:
+A water sprite challenges you to a riddle contest. Cold blue sparks
+drift through the air and vanish before touching the earth.
+
+OPTION1:
+Answer the riddle
+OPTION1_EFFECT:
+HEAL:+3
+OPTION2:
+Walk away
+OPTION2_EFFECT:
+DMG:-2

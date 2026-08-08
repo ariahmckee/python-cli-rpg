@@ -1,0 +1,13 @@
+TITLE: Encounter 64 — Dark Forest
+NARRATIVE:
+A thorned bramble moves to block the path. The wizard's mark flashes on
+a nearby stone and then fades.
+
+OPTION1:
+Cut through
+OPTION1_EFFECT:
+DMG:-3
+OPTION2:
+Find another way
+OPTION2_EFFECT:
+NOCHANGE

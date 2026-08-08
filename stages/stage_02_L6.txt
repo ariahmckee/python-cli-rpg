@@ -1,0 +1,11 @@
+TITLE: Stage 3 — Dark Forest
+IMAGE: stage_L6_S2.txt
+NARRATIVE:
+The dark forest closes behind you, swallowing every familiar landmark.
+Fresh tracks cross your route and vanish toward cover before you can
+identify them.
+
+CHOICES:
+Go left along the path => 5
+Follow the main trail => 6
+Veer right toward the ridge => 7

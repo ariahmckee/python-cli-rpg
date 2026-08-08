@@ -1,0 +1,14 @@
+TITLE: Encounter 06 — Meadow
+IMAGE: encounter_meadow_hare.txt
+NARRATIVE:
+A talking hare offers a hidden pouch beneath a tuft of grass. A distant
+raven calls twice, as if impatient for your answer.
+
+OPTION1:
+Search the tuft
+OPTION1_EFFECT:
+ITEM:+potion
+OPTION2:
+Politely decline
+OPTION2_EFFECT:
+NOCHANGE

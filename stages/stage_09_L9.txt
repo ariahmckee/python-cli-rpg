@@ -1,0 +1,10 @@
+TITLE: Stage 10 — Ocean
+NARRATIVE:
+Cold spray crosses the broad lakeshore as deep water rolls against black
+stones. The tower fills the horizon now; its gate stands open as though
+your arrival was expected.
+
+CHOICES:
+Go left along the path => 8
+Follow the main trail => 9
+Veer right toward the ridge => 0

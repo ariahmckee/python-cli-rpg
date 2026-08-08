@@ -1,0 +1,11 @@
+TITLE: Stage 7 — Forest
+IMAGE: stage_L1_S6.txt
+NARRATIVE:
+Ancient branches knit a shifting roof above the forest trail. Black
+birds wheel toward the tower, carrying scraps of silver ribbon in their
+claws.
+
+CHOICES:
+Go left along the path => 0
+Follow the main trail => 1
+Veer right toward the ridge => 2

@@ -1,0 +1,13 @@
+TITLE: Encounter 42 — Mine
+NARRATIVE:
+Glittering ore catches your eye; a trap might be nearby. The stranger
+keeps one hand hidden and watches your expression carefully.
+
+OPTION1:
+Mine carefully
+OPTION1_EFFECT:
+ITEM:+ore
+OPTION2:
+Ignore the ore
+OPTION2_EFFECT:
+NOCHANGE

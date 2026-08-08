@@ -1,0 +1,11 @@
+TITLE: Stage 8 — Mountains
+IMAGE: stage_L3_S7.txt
+NARRATIVE:
+Snow hisses across the high mountain pass beneath a hard gray sky. Magic
+prickles across your skin as crooked spires become visible through the
+haze.
+
+CHOICES:
+Go left along the path => 2
+Follow the main trail => 3
+Veer right toward the ridge => 4

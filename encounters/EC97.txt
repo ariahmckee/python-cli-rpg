@@ -1,0 +1,10 @@
+TITLE: Encounter 97 — The Kraken's Reach
+IMAGE: encounter_ocean_kraken.txt
+NARRATIVE:
+A kraken erupts from the black water, its tentacles lashing across the
+causeway while the Wizard's tower burns on the horizon.
+
+OPTION1: Sever a tentacle and force a passage
+OPTION1_EFFECT: ITEM:+kraken_tooth
+OPTION2: Endure the waves and hold your course
+OPTION2_EFFECT: DMG:-10

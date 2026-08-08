@@ -1,0 +1,11 @@
+TITLE: Stage 4 — Ocean
+IMAGE: stage_L9_S3.txt
+NARRATIVE:
+Cold spray crosses the broad lakeshore as deep water rolls against black
+stones. The road forks around a newly ruined shrine whose candles still
+smoke.
+
+CHOICES:
+Go left along the path => 8
+Follow the main trail => 9
+Veer right toward the ridge => 0

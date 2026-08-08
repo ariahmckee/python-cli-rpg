@@ -1,0 +1,13 @@
+TITLE: Encounter 41 — Mine
+NARRATIVE:
+The tunnel forks and a lantern dimly blinks ahead. Something unseen
+circles once beyond the edge of your vision.
+
+OPTION1:
+Take the left passage
+OPTION1_EFFECT:
+HEAL:+2
+OPTION2:
+Take the right passage
+OPTION2_EFFECT:
+DMG:-4

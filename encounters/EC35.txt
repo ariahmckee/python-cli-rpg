@@ -1,0 +1,13 @@
+TITLE: Encounter 35 — Mountains
+NARRATIVE:
+A trapped ibex bleats; freeing it might bring luck. For one breath, the
+surrounding wilderness becomes completely silent.
+
+OPTION1:
+Free it
+OPTION1_EFFECT:
+ITEM:+meat
+OPTION2:
+Ignore it
+OPTION2_EFFECT:
+NOCHANGE

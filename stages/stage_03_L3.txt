@@ -1,0 +1,9 @@
+TITLE: Stage 4 — Mountains
+NARRATIVE:
+Snow hisses across the high mountain pass beneath a hard gray sky. The
+road forks around a newly ruined shrine whose candles still smoke.
+
+CHOICES:
+Go left along the path => 2
+Follow the main trail => 3
+Veer right toward the ridge => 4

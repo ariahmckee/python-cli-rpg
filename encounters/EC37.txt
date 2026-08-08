@@ -1,0 +1,13 @@
+TITLE: Encounter 37 — Mountains
+NARRATIVE:
+An avalanche thunder rolls nearby; a shepherd points to a safer pass.
+The path behind you seems subtly different when you glance back.
+
+OPTION1:
+Take the safe pass
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Dash across the slope
+OPTION2_EFFECT:
+DMG:-7

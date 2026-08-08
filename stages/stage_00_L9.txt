@@ -1,0 +1,11 @@
+TITLE: Stage 1 — Ocean
+IMAGE: stage_L9_S0.txt
+NARRATIVE:
+Cold spray crosses the broad lakeshore as deep water rolls against black
+stones. Far beyond the horizon, the Evil Wizard's tower is only a bruise
+against the sky.
+
+CHOICES:
+Go left along the path => 8
+Follow the main trail => 9
+Veer right toward the ridge => 0

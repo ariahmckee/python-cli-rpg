@@ -1,0 +1,10 @@
+TITLE: Stage 10 — Dark Forest
+NARRATIVE:
+The dark forest closes behind you, swallowing every familiar landmark.
+The tower fills the horizon now; its gate stands open as though your
+arrival was expected.
+
+CHOICES:
+Go left along the path => 5
+Follow the main trail => 6
+Veer right toward the ridge => 7

@@ -1,0 +1,9 @@
+TITLE: Stage 4 — Forest
+NARRATIVE:
+Ancient branches knit a shifting roof above the forest trail. The road
+forks around a newly ruined shrine whose candles still smoke.
+
+CHOICES:
+Go left along the path => 0
+Follow the main trail => 1
+Veer right toward the ridge => 2

@@ -1,0 +1,14 @@
+TITLE: Encounter 30 — Mountains
+IMAGE: encounter_mountain_yeti.txt
+NARRATIVE:
+A cold-clad yeti ambles into view and offers to share a cave. A low note
+hums through the ground while you weigh the offer.
+
+OPTION1:
+Follow to the cave
+OPTION1_EFFECT:
+HEAL:+8
+OPTION2:
+Refuse and prepare to fight
+OPTION2_EFFECT:
+DMG:-6

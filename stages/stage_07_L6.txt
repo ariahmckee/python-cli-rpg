@@ -1,0 +1,10 @@
+TITLE: Stage 8 — Dark Forest
+NARRATIVE:
+The dark forest closes behind you, swallowing every familiar landmark.
+Magic prickles across your skin as crooked spires become visible through
+the haze.
+
+CHOICES:
+Go left along the path => 5
+Follow the main trail => 6
+Veer right toward the ridge => 7

@@ -1,0 +1,14 @@
+TITLE: Encounter 69 — Dark Forest
+IMAGE: encounter_dark_pact.txt
+NARRATIVE:
+A shadowy figure offers a pact: a boon for a small memory. Whatever you
+decide, you sense that the tower has taken notice.
+
+OPTION1:
+Accept
+OPTION1_EFFECT:
+ITEM:+memory
+OPTION2:
+Refuse
+OPTION2_EFFECT:
+DMG:-4

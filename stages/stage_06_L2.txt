@@ -1,0 +1,11 @@
+TITLE: Stage 7 — Stream
+IMAGE: stage_L2_S6.txt
+NARRATIVE:
+Clear water chatters over pale stones beside the winding path. Black
+birds wheel toward the tower, carrying scraps of silver ribbon in their
+claws.
+
+CHOICES:
+Go left along the path => 1
+Follow the main trail => 2
+Veer right toward the ridge => 3

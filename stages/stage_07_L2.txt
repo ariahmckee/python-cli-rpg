@@ -1,0 +1,10 @@
+TITLE: Stage 8 — Stream
+NARRATIVE:
+Clear water chatters over pale stones beside the winding path. Magic
+prickles across your skin as crooked spires become visible through the
+haze.
+
+CHOICES:
+Go left along the path => 1
+Follow the main trail => 2
+Veer right toward the ridge => 3

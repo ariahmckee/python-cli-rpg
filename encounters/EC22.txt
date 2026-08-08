@@ -1,0 +1,14 @@
+TITLE: Encounter 22 — Stream
+IMAGE: encounter_water_sprite.txt
+NARRATIVE:
+A water sprite challenges you to a riddle contest. The stranger keeps
+one hand hidden and watches your expression carefully.
+
+OPTION1:
+Answer the riddle
+OPTION1_EFFECT:
+HEAL:+3
+OPTION2:
+Walk away
+OPTION2_EFFECT:
+DMG:-2

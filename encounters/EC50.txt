@@ -1,0 +1,14 @@
+TITLE: Encounter 50 — River
+IMAGE: encounter_river_boat.txt
+NARRATIVE:
+A fisher-boat is moored with steaming fish on the deck. A low note hums
+through the ground while you weigh the offer.
+
+OPTION1:
+Trade for fish
+OPTION1_EFFECT:
+HEAL:+6
+OPTION2:
+Pass by
+OPTION2_EFFECT:
+NOCHANGE

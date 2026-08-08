@@ -1,0 +1,11 @@
+TITLE: Stage 3 — Desert
+IMAGE: stage_L7_S2.txt
+NARRATIVE:
+Heat shimmers above the badlands while dust curls around your boots.
+Fresh tracks cross your route and vanish toward cover before you can
+identify them.
+
+CHOICES:
+Go left along the path => 6
+Follow the main trail => 7
+Veer right toward the ridge => 8

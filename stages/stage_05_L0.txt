@@ -1,0 +1,11 @@
+TITLE: Stage 6 — Meadow
+IMAGE: stage_L0_S5.txt
+NARRATIVE:
+Wind combs the meadow grass into long green waves as the road narrows
+ahead. The air grows unnaturally still, and even your footsteps seem
+reluctant to follow.
+
+CHOICES:
+Go left along the path => 9
+Follow the main trail => 0
+Veer right toward the ridge => 1

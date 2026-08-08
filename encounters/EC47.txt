@@ -1,0 +1,13 @@
+TITLE: Encounter 47 — Mine
+NARRATIVE:
+The tunnel forks and a lantern dimly blinks ahead. The path behind you
+seems subtly different when you glance back.
+
+OPTION1:
+Take the left passage
+OPTION1_EFFECT:
+HEAL:+2
+OPTION2:
+Take the right passage
+OPTION2_EFFECT:
+DMG:-4

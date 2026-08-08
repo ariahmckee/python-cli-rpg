@@ -1,0 +1,13 @@
+TITLE: Encounter 38 — Mountains
+NARRATIVE:
+A trapped ibex bleats; freeing it might bring luck. Cold blue sparks
+drift through the air and vanish before touching the earth.
+
+OPTION1:
+Free it
+OPTION1_EFFECT:
+ITEM:+meat
+OPTION2:
+Ignore it
+OPTION2_EFFECT:
+NOCHANGE

@@ -1,0 +1,14 @@
+TITLE: Encounter 99 — Ocean
+IMAGE: encounter_ocean_skiff.txt
+NARRATIVE:
+A fisherfolk call from a small skiff offering sailor's stew. Whatever
+you decide, you sense that the tower has taken notice.
+
+OPTION1:
+Accept stew
+OPTION1_EFFECT:
+HEAL:+6
+OPTION2:
+Politely refuse
+OPTION2_EFFECT:
+NOCHANGE

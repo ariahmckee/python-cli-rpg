@@ -1,0 +1,13 @@
+TITLE: Encounter 04 — Meadow
+NARRATIVE:
+A satchel lies half-buried in the grass; its cloth is embroidered. The
+wizard's mark flashes on a nearby stone and then fades.
+
+OPTION1:
+Open it
+OPTION1_EFFECT:
+HEAL:+6
+OPTION2:
+Leave it be
+OPTION2_EFFECT:
+DMG:-3

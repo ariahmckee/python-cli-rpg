@@ -1,0 +1,14 @@
+TITLE: Encounter 16 — Forest
+IMAGE: encounter_forest_fae.txt
+NARRATIVE:
+A fae lantern floats and hums; it beckons you deeper into the trees. A
+distant raven calls twice, as if impatient for your answer.
+
+OPTION1:
+Follow the light
+OPTION1_EFFECT:
+HEAL:+4
+OPTION2:
+Ignore it
+OPTION2_EFFECT:
+NOCHANGE

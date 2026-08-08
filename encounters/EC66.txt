@@ -1,0 +1,14 @@
+TITLE: Encounter 66 — Dark Forest
+IMAGE: encounter_dark_pact.txt
+NARRATIVE:
+A shadowy figure offers a pact: a boon for a small memory. A distant
+raven calls twice, as if impatient for your answer.
+
+OPTION1:
+Accept
+OPTION1_EFFECT:
+ITEM:+memory
+OPTION2:
+Refuse
+OPTION2_EFFECT:
+DMG:-4

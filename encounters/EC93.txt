@@ -1,0 +1,15 @@
+TITLE: Encounter 93 — Ocean
+IMAGE: encounter_ocean_skiff.txt
+NARRATIVE:
+A fisherfolk call from a small skiff offering sailor's stew. A gust
+scatters dust across the scene, briefly revealing a second set of
+tracks.
+
+OPTION1:
+Accept stew
+OPTION1_EFFECT:
+HEAL:+6
+OPTION2:
+Politely refuse
+OPTION2_EFFECT:
+NOCHANGE

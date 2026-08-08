@@ -1,0 +1,10 @@
+TITLE: Stage 10 — Forest
+NARRATIVE:
+Ancient branches knit a shifting roof above the forest trail. The tower
+fills the horizon now; its gate stands open as though your arrival was
+expected.
+
+CHOICES:
+Go left along the path => 0
+Follow the main trail => 1
+Veer right toward the ridge => 2

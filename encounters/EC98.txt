@@ -1,0 +1,13 @@
+TITLE: Encounter 98 — Ocean
+NARRATIVE:
+A bottle with a message sways on the shore. Cold blue sparks drift
+through the air and vanish before touching the earth.
+
+OPTION1:
+Open it
+OPTION1_EFFECT:
+ITEM:+map_piece
+OPTION2:
+Leave it
+OPTION2_EFFECT:
+NOCHANGE

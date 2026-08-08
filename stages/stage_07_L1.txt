@@ -1,0 +1,11 @@
+TITLE: Stage 8 — Forest
+IMAGE: stage_L1_S7.txt
+NARRATIVE:
+Ancient branches knit a shifting roof above the forest trail. Magic
+prickles across your skin as crooked spires become visible through the
+haze.
+
+CHOICES:
+Go left along the path => 0
+Follow the main trail => 1
+Veer right toward the ridge => 2

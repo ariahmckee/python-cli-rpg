@@ -1,0 +1,10 @@
+TITLE: Stage 4 — Mountains (arid)
+IMAGE: stage_L8_S3.txt
+NARRATIVE:
+Sun-baked crags rise like broken battlements along the exposed ridge.
+The road forks around a newly ruined shrine whose candles still smoke.
+
+CHOICES:
+Go left along the path => 7
+Follow the main trail => 8
+Veer right toward the ridge => 9

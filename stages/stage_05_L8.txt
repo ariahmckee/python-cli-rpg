@@ -1,0 +1,11 @@
+TITLE: Stage 6 — Mountains (arid)
+IMAGE: stage_L8_S5.txt
+NARRATIVE:
+Sun-baked crags rise like broken battlements along the exposed ridge.
+The air grows unnaturally still, and even your footsteps seem reluctant
+to follow.
+
+CHOICES:
+Go left along the path => 7
+Follow the main trail => 8
+Veer right toward the ridge => 9

@@ -1,0 +1,10 @@
+TITLE: Stage 3 — Forest
+NARRATIVE:
+Ancient branches knit a shifting roof above the forest trail. Fresh
+tracks cross your route and vanish toward cover before you can identify
+them.
+
+CHOICES:
+Go left along the path => 0
+Follow the main trail => 1
+Veer right toward the ridge => 2

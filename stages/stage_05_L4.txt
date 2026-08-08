@@ -1,0 +1,10 @@
+TITLE: Stage 6 — Mine
+NARRATIVE:
+Mineral light glimmers along the cavern walls as echoes multiply in the
+dark. The air grows unnaturally still, and even your footsteps seem
+reluctant to follow.
+
+CHOICES:
+Go left along the path => 3
+Follow the main trail => 4
+Veer right toward the ridge => 5

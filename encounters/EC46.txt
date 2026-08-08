@@ -1,0 +1,14 @@
+TITLE: Encounter 46 — Mine
+IMAGE: encounter_mine_miner.txt
+NARRATIVE:
+A miner offers a rusty pick in exchange for a song. A distant raven
+calls twice, as if impatient for your answer.
+
+OPTION1:
+Sing
+OPTION1_EFFECT:
+ITEM:+pick
+OPTION2:
+Decline
+OPTION2_EFFECT:
+DMG:-2

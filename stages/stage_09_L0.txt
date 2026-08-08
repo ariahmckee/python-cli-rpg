@@ -1,0 +1,10 @@
+TITLE: Stage 10 — Meadow
+NARRATIVE:
+Wind combs the meadow grass into long green waves as the road narrows
+ahead. The tower fills the horizon now; its gate stands open as though
+your arrival was expected.
+
+CHOICES:
+Go left along the path => 9
+Follow the main trail => 0
+Veer right toward the ridge => 1

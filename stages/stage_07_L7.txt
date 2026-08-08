@@ -1,0 +1,11 @@
+TITLE: Stage 8 — Desert
+IMAGE: stage_L7_S7.txt
+NARRATIVE:
+Heat shimmers above the badlands while dust curls around your boots.
+Magic prickles across your skin as crooked spires become visible through
+the haze.
+
+CHOICES:
+Go left along the path => 6
+Follow the main trail => 7
+Veer right toward the ridge => 8

@@ -1,0 +1,11 @@
+TITLE: Stage 7 — Mountains
+IMAGE: stage_L3_S6.txt
+NARRATIVE:
+Snow hisses across the high mountain pass beneath a hard gray sky. Black
+birds wheel toward the tower, carrying scraps of silver ribbon in their
+claws.
+
+CHOICES:
+Go left along the path => 2
+Follow the main trail => 3
+Veer right toward the ridge => 4

@@ -1,0 +1,10 @@
+TITLE: Stage 9 — Mountains
+IMAGE: stage_L3_S8.txt
+NARRATIVE:
+Snow hisses across the high mountain pass beneath a hard gray sky. The
+final wild country falls behind you, leaving only the tower road ahead.
+
+CHOICES:
+Go left along the path => 2
+Follow the main trail => 3
+Veer right toward the ridge => 4

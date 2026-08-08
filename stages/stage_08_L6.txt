@@ -1,0 +1,10 @@
+TITLE: Stage 9 — Dark Forest
+NARRATIVE:
+The dark forest closes behind you, swallowing every familiar landmark.
+The final wild country falls behind you, leaving only the tower road
+ahead.
+
+CHOICES:
+Go left along the path => 5
+Follow the main trail => 6
+Veer right toward the ridge => 7

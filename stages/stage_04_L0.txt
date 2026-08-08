@@ -1,0 +1,10 @@
+TITLE: Stage 5 — Meadow
+NARRATIVE:
+Wind combs the meadow grass into long green waves as the road narrows
+ahead. A distant bell sounds once, although no village appears on any
+map.
+
+CHOICES:
+Go left along the path => 9
+Follow the main trail => 0
+Veer right toward the ridge => 1

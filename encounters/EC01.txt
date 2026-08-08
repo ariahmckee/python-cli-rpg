@@ -1,0 +1,13 @@
+TITLE: Encounter 01 — Meadow
+NARRATIVE:
+A satchel lies half-buried in the grass; its cloth is embroidered.
+Something unseen circles once beyond the edge of your vision.
+
+OPTION1:
+Open it
+OPTION1_EFFECT:
+HEAL:+6
+OPTION2:
+Leave it be
+OPTION2_EFFECT:
+DMG:-3

@@ -1,0 +1,10 @@
+TITLE: Stage 7 — Mine
+NARRATIVE:
+Mineral light glimmers along the cavern walls as echoes multiply in the
+dark. Black birds wheel toward the tower, carrying scraps of silver
+ribbon in their claws.
+
+CHOICES:
+Go left along the path => 3
+Follow the main trail => 4
+Veer right toward the ridge => 5

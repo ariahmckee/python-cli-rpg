@@ -1,0 +1,13 @@
+TITLE: Encounter 61 — Dark Forest
+NARRATIVE:
+A thorned bramble moves to block the path. Something unseen circles once
+beyond the edge of your vision.
+
+OPTION1:
+Cut through
+OPTION1_EFFECT:
+DMG:-3
+OPTION2:
+Find another way
+OPTION2_EFFECT:
+NOCHANGE

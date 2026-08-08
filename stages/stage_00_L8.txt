@@ -1,0 +1,10 @@
+TITLE: Stage 1 — Mountains (arid)
+NARRATIVE:
+Sun-baked crags rise like broken battlements along the exposed ridge.
+Far beyond the horizon, the Evil Wizard's tower is only a bruise against
+the sky.
+
+CHOICES:
+Go left along the path => 7
+Follow the main trail => 8
+Veer right toward the ridge => 9

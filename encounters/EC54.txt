@@ -1,0 +1,13 @@
+TITLE: Encounter 54 — River
+NARRATIVE:
+A rope bridge groans; a knot seems loose. The wizard's mark flashes on a
+nearby stone and then fades.
+
+OPTION1:
+Try to cross carefully
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Run across
+OPTION2_EFFECT:
+DMG:-5

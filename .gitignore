@@ -1,0 +1,62 @@
+# Virtual environments
+venv/
+.venv/
+.venv-*/
+env/
+.env/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, type-checker, and linter caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Coverage and build output
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+punchlist.txt
+images/working/
+assets/
+
+# Legacy coursework and development scratch files
+assignment-guideline*.txt
+scratch-pad.py
+Title Text Builder.pages
+dev/
+encounters v1/
+images for conversion/
+stages v1/
+quest_engine_v1.py
+text_replace.py
+
+# Unused audio experiments and voice demos
+music/working/
+music/voice/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor-local files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime logs
+*.log

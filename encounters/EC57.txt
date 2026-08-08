@@ -1,0 +1,13 @@
+TITLE: Encounter 57 — River
+NARRATIVE:
+A rope bridge groans; a knot seems loose. The path behind you seems
+subtly different when you glance back.
+
+OPTION1:
+Try to cross carefully
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Run across
+OPTION2_EFFECT:
+DMG:-5

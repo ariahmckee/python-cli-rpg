@@ -1,0 +1,13 @@
+TITLE: Encounter 91 — Ocean
+NARRATIVE:
+Something large moves beneath the water; a log floats nearby. Something
+unseen circles once beyond the edge of your vision.
+
+OPTION1:
+Climb the log
+OPTION1_EFFECT:
+NOCHANGE
+OPTION2:
+Wade in to investigate
+OPTION2_EFFECT:
+DMG:-7

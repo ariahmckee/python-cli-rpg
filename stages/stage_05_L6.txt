@@ -1,0 +1,10 @@
+TITLE: Stage 6 — Dark Forest
+NARRATIVE:
+The dark forest closes behind you, swallowing every familiar landmark.
+The air grows unnaturally still, and even your footsteps seem reluctant
+to follow.
+
+CHOICES:
+Go left along the path => 5
+Follow the main trail => 6
+Veer right toward the ridge => 7
